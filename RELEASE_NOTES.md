@@ -13,6 +13,20 @@ These release notes only cover the current major version.
 
 
 
+## 0.4.5
+
+This patch makes `OnboardingWelcomeScreen` look like Apple's own welcome sheets on macOS.
+
+### 📺 Screens
+
+* `OnboardingWelcomeScreen` is now leading-aligned on macOS, with large, bold titles and a primary-colored text.
+* `OnboardingWelcomeScreen` now places its text in the title stack, right below the titles, on all platforms.
+* `OnboardingWelcomeScreenStyle` has new, optional `welcomeTitleColor`, `titleColor` and `textColor` overrides.
+* `OnboardingWelcomeScreenStyle` has a new `textSpacing` between the titles and the text.
+* `OnboardingWelcomeScreenAlignment` has a new, platform-specific `.standard` alignment.
+
+
+
 ## 0.4.4
 
 This patch makes USP list item style align icons and texts.

@@ -26,8 +26,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "OnboardingKit",
-            url: "https://github.com/Kankoda/OnboardingKit-Binaries/releases/download/0.4.4/OnboardingKit.zip",
-            checksum: "9422736893dce44931e842d2c20f67a442597cb07c984ca30bb972e05b794574"
+            url: "https://github.com/Kankoda/OnboardingKit-Binaries/releases/download/0.4.5/OnboardingKit.zip",
+            checksum: "292f3485a74d220fdc7e6abcdc4c995133f82f36540d043e7eafae135c3bb712"
         ),
         .target(
             name: "OnboardingKitDependencies",
