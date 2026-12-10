@@ -13,9 +13,19 @@ These release notes only cover the current major version.
 
 
 
+## 0.4.6
+
+This patch makes `OnboardingWelcomeScreen` match the native iOS design.
+
+### 📺 Screens
+
+* `OnboardingWelcomeScreen` now uses large, bold titles and a primary-colored text on iOS as well.
+
+
+
 ## 0.4.5
 
-This patch makes `OnboardingWelcomeScreen` look like Apple's own welcome sheets on macOS.
+This patch makes `OnboardingWelcomeScreen` match the native macOS design.
 
 ### 📺 Screens
 
