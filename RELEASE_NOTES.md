@@ -13,6 +13,12 @@ These release notes only cover the current major version.
 
 
 
+## 0.4.7
+
+This version updates `LicenseKit` to 2.4.3.
+
+
+
 ## 0.4.6
 
 This patch makes `OnboardingWelcomeScreen` match the native iOS design.
